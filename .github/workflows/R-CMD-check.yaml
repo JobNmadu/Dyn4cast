@@ -19,7 +19,7 @@ jobs:
         config:
 #          - {os: macOS-14,   r: 'release'}
           - {os: macOS-15,   r: 'release'}
-          - {os: macOS-26,   r: 'release'}
+          - {os: macOS-27,   r: 'release'}
 
           - {os: windows-latest,   r: '4.2'}
           - {os: windows-latest,   r: '4.6'}
