@@ -17,14 +17,14 @@ jobs:
       fail-fast: false
       matrix:
         config:
-#          - {os: macOS-14,   r: 'release'}
-          - {os: macOS-15,   r: 'release'}
+#         - {os: macOS-14,   r: 'release'}
+          - {os: macOS-26,   r: 'release'}
           - {os: macOS-27,   r: 'release'}
 
           - {os: windows-latest,   r: '4.2'}
           - {os: windows-latest,   r: '4.6'}
           - {os: windows-latest,   r: 'release'}
-#          - {os: windows-latest,   r: 'devel'}
+#         - {os: windows-latest,   r: 'devel'}
 
           - {os: ubuntu-latest,   r: 'devel', http-user-agent: 'release'}
           - {os: ubuntu-latest,   r: 'release'}
