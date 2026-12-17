@@ -296,8 +296,8 @@ Linearsystems(y, x, 3, 15)
 #>     corrplot::corrplot.mixed(r, bg = "forestgreen", lower.col = "black", 
 #>         tl.pos = "lt", tl.col = "darkgreen")
 #> }
-#> <bytecode: 0x58968d076e50>
-#> <environment: 0x58968d0772b0>
+#> <bytecode: 0x5d5ae6831a00>
+#> <environment: 0x5d5ae6831e28>
 #> 
 #> 
 #> $`Summary of numeric variables`
