@@ -7,7 +7,8 @@
 # Dyn4cast <img src="man/figures/logo.png" align="right" alt="" width="150" height="150" />
 
 <!-- Version 0.8-6 
-&#10;Version 11.11.28-2; documentation built for `Dyn4cast` 2026-12-16    -->
+&#10;Version 11.11.28-3; documentation built for `Dyn4cast` 2026-12-18
+&#10;-->
 
 <!-- badges: start -->
 

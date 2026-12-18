@@ -31,7 +31,9 @@ dev_version <- getNamespaceVersion("Dyn4cast")
 
 <!-- Version 0.8-6 
 
-Version `r getNamespaceVersion("Dyn4cast")`; documentation built for `Dyn4cast` `r Sys.Date()`    -->
+Version `r getNamespaceVersion("Dyn4cast")`; documentation built for `Dyn4cast` `r Sys.Date()`
+
+-->
 
 
 <!-- badges: start -->
