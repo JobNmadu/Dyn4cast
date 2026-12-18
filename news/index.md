@@ -1,5 +1,11 @@
 # Changelog
 
+## Dyn4cast 11.11.28-3
+
+CRAN release: 2026-12-17
+
+citation page.
+
 ## Dyn4cast 11.11.28-2
 
 CRAN release: 2026-11-24
